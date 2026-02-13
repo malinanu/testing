@@ -1,0 +1,10 @@
+{
+  "name": "simple-fullstack-app",
+  "version": "1.0.0",
+  "description": "Simple fullstack app with React and Express",
+  "scripts": {
+    "server": "cd backend && node server.js",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  }
+}
